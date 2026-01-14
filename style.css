@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
+/* /* @import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
 
 * {
   box-sizing: border-box;
@@ -44,9 +44,9 @@ body {
     Arial, sans-serif;
   padding: 50px 18px;
   color: var(--text-dark);
-}
+} 
 
-/* -------------------- Main Card Layout -------------------- */
+
 .card {
   width: 860px;
   max-width: 95vw;
@@ -142,7 +142,7 @@ body {
   margin-top: 8px;
 }
 
-/* Each summary row */
+
 .row {
   display: flex;
   align-items: center;
@@ -228,7 +228,7 @@ body {
   color: var(--row-blue);
 }
 
-/* -------------------- Button -------------------- */
+
 .btn {
   margin-top: 18px;
   border: none;

@@ -5,23 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Result Summary Card</title>
 
-    <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      tailwind.config = {
-        theme: {
-          gridTemplateColumns: {
-            "5/3": "1fr 1.25fr",
-          },
-          extend: {
-            colors: {
-              "red-500": "#ff5555",
-              "yellow-500": "#ffb020",
-              "green-500": "#13b887",
+      tailwind = {
+        config: {
+          theme: {
+            extend: {
+              colors: {
+                "red-500": "#ff5555",
+                "yellow-500": "#ffb020",
+                "green-500": "#13b887",
+              },
+              gridTemplateColumns: {
+                "custom-53": "1fr 1.25fr",
+              },
             },
           },
         },
       };
     </script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
@@ -38,7 +40,8 @@
     class="min-h-screen flex items-center justify-center bg-blue-50 px-4 py-12"
   >
     <section
-      class="w-full max-w-4xl bg-white rounded-3xl shadow-2xl grid grid-cols-1 md:grid-cols-5/3 overflow-hidden"
+      class="w-full max-w-4xl bg-white rounded-3xl shadow-2xl grid overflow-hidden md:grid-custom-53"
+      style="grid-template-columns: 1fr 1.25fr"
     >
       <div
         class="bg-gradient-to-b from-purple-600 to-blue-600 text-white p-10 md:p-12 flex flex-col items-center text-center gap-5"
