@@ -5,75 +5,132 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Result Summary Card</title>
 
-    <link rel="stylesheet" href="/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          gridTemplateColumns: {
+            "5/3": "1fr 1.25fr",
+          },
+          extend: {
+            colors: {
+              "red-500": "#ff5555",
+              "yellow-500": "#ffb020",
+              "green-500": "#13b887",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Hanken Grotesk", system-ui, -apple-system, Segoe UI,
+          Roboto, Arial, sans-serif;
+      }
+    </style>
   </head>
 
-  <body>
-    <section class="card">
-      <div class="left">
-        <div class="small-title">Your Result</div>
+  <body
+    class="min-h-screen flex items-center justify-center bg-blue-50 px-4 py-12"
+  >
+    <section
+      class="w-full max-w-4xl bg-white rounded-3xl shadow-2xl grid grid-cols-1 md:grid-cols-5/3 overflow-hidden"
+    >
+      <div
+        class="bg-gradient-to-b from-purple-600 to-blue-600 text-white p-10 md:p-12 flex flex-col items-center text-center gap-5"
+      >
+        <div class="text-xl font-bold opacity-75 tracking-wide">
+          Your Result
+        </div>
 
-        <div class="score-circle">
+        <div
+          class="w-48 h-48 rounded-full bg-gradient-to-br from-black/20 via-black/5 to-transparent flex items-center justify-center"
+        >
           <div>
-            <div class="score-number">76</div>
-            <span class="score-outof">of 100</span>
+            <div class="text-7xl font-black leading-none">76</div>
+            <span class="block mt-2 opacity-65 font-bold text-base"
+              >of 100</span
+            >
           </div>
         </div>
 
-        <h2>Great</h2>
+        <h2 class="m-0 text-4xl font-black">Great</h2>
 
-        <p class="desc">
+        <p class="m-0 max-w-xs opacity-78 leading-relaxed text-base">
           You scored higher than 65% of the people who have taken these tests.
         </p>
       </div>
 
-      <!-- RIGHT SIDE (Summary list + button) -->
-      <div class="right">
-        <h3>Summary</h3>
+      <div class="p-10 md:p-12 flex flex-col gap-4">
+        <h3 class="m-0 text-2xl font-black">Summary</h3>
 
-        <div class="rows">
-          <div class="row red">
-            <div class="label">
-              <span class="icon"></span>
+        <div class="flex flex-col gap-3.5 mt-2">
+          <div
+            class="flex items-center justify-between rounded-2xl p-3.5 bg-red-50 text-base"
+          >
+            <div class="flex items-center gap-2.5 font-bold text-red-500">
+              <span
+                class="w-4 h-4 rounded-sm bg-red-500/35 inline-block"
+              ></span>
               <span>Reaction</span>
             </div>
-            <div class="value">
-              <span>80</span> <span class="light">/ 100</span>
+            <div class="font-black text-gray-800">
+              <span>80</span> <span class="opacity-45 font-black">/ 100</span>
             </div>
           </div>
 
-          <div class="row yellow">
-            <div class="label">
-              <span class="icon"></span>
+          <div
+            class="flex items-center justify-between rounded-2xl p-3.5 bg-yellow-50 text-base"
+          >
+            <div class="flex items-center gap-2.5 font-bold text-yellow-500">
+              <span
+                class="w-4 h-4 rounded-sm bg-yellow-500/35 inline-block"
+              ></span>
               <span>Memory</span>
             </div>
-            <div class="value">
-              <span>92</span> <span class="light">/ 100</span>
+            <div class="font-black text-gray-800">
+              <span>92</span> <span class="opacity-45 font-black">/ 100</span>
             </div>
           </div>
 
-          <div class="row green">
-            <div class="label">
-              <span class="icon"></span>
+          <div
+            class="flex items-center justify-between rounded-2xl p-3.5 bg-green-50 text-base"
+          >
+            <div class="flex items-center gap-2.5 font-bold text-green-500">
+              <span
+                class="w-4 h-4 rounded-sm bg-green-500/35 inline-block"
+              ></span>
               <span>Verbal</span>
             </div>
-            <div class="value">
-              <span>61</span> <span class="light">/ 100</span>
+            <div class="font-black text-gray-800">
+              <span>61</span> <span class="opacity-45 font-black">/ 100</span>
             </div>
           </div>
 
-          <div class="row blue">
-            <div class="label">
-              <span class="icon"></span>
+          <div
+            class="flex items-center justify-between rounded-2xl p-3.5 bg-blue-50 text-base"
+          >
+            <div class="flex items-center gap-2.5 font-bold text-blue-600">
+              <span
+                class="w-4 h-4 rounded-sm bg-blue-600/35 inline-block"
+              ></span>
               <span>Visual</span>
             </div>
-            <div class="value">
-              <span>73</span> <span class="light">/ 100</span>
+            <div class="font-black text-gray-800">
+              <span>73</span> <span class="opacity-45 font-black">/ 100</span>
             </div>
           </div>
         </div>
 
-        <button class="btn">Continue</button>
+        <button
+          class="mt-4 border-none rounded-full px-4 py-4 w-full text-base font-black cursor-pointer text-white bg-gray-800 transition-all duration-180 hover:bg-gray-700 hover:translate-y-px"
+        >
+          Continue
+        </button>
       </div>
     </section>
   </body>
